@@ -27,6 +27,15 @@ Emil works on two PCs at once. Remind him of these rules at the start of a sessi
 - **During:** notebooks are edited only in Fabric (commit via Fabric Git sync); docs only locally. Never the same file in both places between syncs.
 - **Stop / switch:** commit and `git push` local edits; commit notebooks from Fabric. A local commit is not on GitHub until it's pushed. Check `git status -sb` for "ahead"/"behind" before calling things in sync.
 
+## Fabric capacity cost — ALWAYS remind (since 2026-12-10)
+
+The F2 capacity `emildp700fabric` bills every hour it is running, used or not (~1,800–2,000 DKK/month if always on). A forgotten running capacity produced a 1,116 DKK invoice for November 2026. Claude must raise this **every session, without exception**:
+
+- **Start:** ask whether F2 is needed today; if it gets resumed, note it.
+- **Stop / switch:** "Is F2 paused?" (Azure portal → `emildp700fabric` → Pause). Ask before ending, even in short sessions.
+- **Whenever** capacity, schedules, Publish to web, or trial expiry come up: name the hourly cost.
+- Backstop: an Azure budget alert. Claude can't see Azure between sessions, so the alert is what catches a miss.
+
 ## Secrets
 
 - Secret **names** (e.g. `alert-ntfy-topic`) go in code; **values** never do — they live in Azure Key Vault. Before any permissions/secrets step, Claude states which account can write secrets (details in Claude's local memory, not in this public repo).
