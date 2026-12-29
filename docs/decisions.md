@@ -172,6 +172,7 @@
 - **2026-11-17** — **Git history not rewritten for now (Emil).** Repo is public (Emil, 2026-11-14). A censored history (personal strings removed, all commits on the GitHub no-reply address) exists only as the local branch `censored-history` on the laptop; GitHub `main` keeps the original history. A force-push would change every commit ID and needs Fabric Source control at 0 changes first, then Update in Fabric.
 - **2026-10-28** — **Second PC in use (Emil).** Sync rules added to CLAUDE.md: notebooks edited only in Fabric, docs only locally; `git pull` at start, commit + push before switching.
 - **2026-12-10** — **F2 cost incident [fact, Microsoft invoice G203964190]:** 1,116.31 DKK for Nov 2026, most likely F2 `emildp700fabric` left running after the trial ended (to confirm in Cost analysis). F2 **paused 2026-12-10** (Emil). Follow-ups: refund request via Azure billing support; Azure budget alert; CLAUDE.md now requires a pause reminder at every session start/stop. Open: the Monday schedule + Publish-to-web report are down while F2 is paused → decide always-on vs. manual runs.
+- **2026-12-29** — F2 cost incident resolved [fact, Azure billing portal]: G203964190 (1,116.31 DKK) **voided**, rebilled as G208203950 = **401.31 DKK**, status Paid (card charged 2026-12-09); amount due 0. Microsoft's reduction: 715 DKK. Open: confirm the 715 DKK overpayment comes back (card refund or Azure credit).
 
 ## Polish backlog (after the Power BI report, before the 17 Oct gate review)
 
